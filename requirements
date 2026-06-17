@@ -1,0 +1,3 @@
+Cały projekt korzysta z trzech paczek - mujoco, torch (do obsługi sieci neuronowej) oraz numpy (do obliczeń wektorowych).
+Do prawidłowego działania robota w Mujoco konieczne jest przede wszystkim pobranie paczki mujoco_menagerie z GitHuba - w tej paczce znajduje się 
+robot emika panda wykorzystywany w projekcie. 
